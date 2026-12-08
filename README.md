@@ -1,4 +1,6 @@
 # Ex-2-GENERATION OF LEXICAL TOKENS LEX FLEX TOOL
+# Date : 08.12.2026
+# Reg no : 212225040362
 # AIM
 ## To write a lex program to implement lexical analyzer to recognize a few patterns.
 # ALGORITHM
@@ -79,7 +81,8 @@ return 0;
 
 ```
 # OUTPUT
-<img width="1920" height="1080" alt="Screenshot (289)" src="https://github.com/user-attachments/assets/dfcd83eb-6a1f-4a9f-876c-de6cce2f0c3c" />
+<img width="977" height="551" alt="WhatsApp Image 2026-12-07 at 10 28 51 AM" src="https://github.com/user-attachments/assets/609e9816-f36c-4e92-bf13-1260816d2082" />
+
 
 # RESULT
 ## The lexical analyzer is implemented using lex and the output is verified.
